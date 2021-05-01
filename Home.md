@@ -48,6 +48,13 @@ If you need set some attributes for you block or block child, use **'attributes'
   }
 ...
 ```
+**htmlCreator** is property, which has some function. The function will be work for every item in _**data**_ . It always must return a string with HTML. 
+
+## htmlGenerators 
+
+File htmlGenerators.js has basic html generators, which we can use for different _**data**_
+
+
 # Render _detailBlocks_
 Ok, we have array with a lot of objects. And now we must convert this simple objects data to HTML.
 
