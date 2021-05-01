@@ -48,7 +48,9 @@ If you need set some attributes for you block or block child, use **'attributes'
   }
 ...
 ```
-**htmlCreator** is property, which has some function. The function will be work for every item in _**data**_ . It always must return a string with HTML. 
+**listItem.htmlCreator** is property, which has some function. The function will be work for every item in _**data**_ . It always must return a string with HTML. 
+
+But **detailBlock.htmlCreator** will be used for creating main block. The block can have different stucture, but it must have the **tag **with id="${listId}#. And result of **createList()** will be append to this **tag **
 
 ## htmlGenerators 
 
