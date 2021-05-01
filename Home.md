@@ -49,14 +49,41 @@ If you need set some attributes for you block or block child, use **'attributes'
 ...
 ```
 # Render _detailBlocks_
-Ok, we have array with a lot of objects. And now we must cnvert simple object data to something HTML
+Ok, we have array with a lot of objects. And now we must convert this simple objects data to HTML.
+
 File _code.js_ has basic functions:  **createList()**, **createBlock()**
 
-### createList()
+## createList()
 
+```
+const createList = ({tag: tagName, classList, attributes, data, htmlCreator}) => {
+    return data.map((item) => {
+        const tag = document.createElement(tagName);
+        tag.classList.add(...classList || '');
+        attributes && attributes.forEach(a => tag.setAttribute(a.attr, a.value))
+        tag.innerHTML = htmlCreator(item);
+        return tag;
+    })
+};
+```
 This function is used for getting array with Node`s objects
 
 **Parameters for createList()** : _tag_ , _classList_ , _attributes_ , _data_ , _htmlCreator _
+Oh, is it not at **listItem** ?). Yes, it`s data we alredy have, cool.
+
+ 
+**createBlock()**
+
+```
+const createBlock = (blockData) => {
+    const block = document.createElement(blockData.tag);
+    block.classList.add(...blockData.tagClasses);
+    blockData.attributes && blockData.attributes.forEach(a => block.setAttribute(a.attr, a.value))
+    block.innerHTML = blockData.htmlCreator(blockData)
+    return block;
+};
+```
+We use it for creating father block for our children list.
 
 
 
