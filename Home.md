@@ -50,7 +50,7 @@ If you need set some attributes for you block or block child, use **'attributes'
 ```
 **listItem.htmlCreator** is property, which has some function. The function will be work for every item in _**data**_ . It always must return a string with HTML. 
 
-But **detailBlock.htmlCreator** will be used for creating main block. The block can have different stucture, but it must have the **tag **with id="${listId}#. And result of **createList()** will be append to this **tag **
+But **detailBlock.htmlCreator** will be used for creating main block. The block can have different stucture, but it must have the **tag** with id="${listId}#. And result of **createList()** will be append to this **tag**
 
 ## htmlGenerators 
 
@@ -94,8 +94,20 @@ const createBlock = (blockData) => {
 ```
 We use it for creating father block for our children list.
 
+**Result**
 
+For result we just need mapping the ' **detailBlocks** ' and create 'main block' with **'createBlock()'** for current object, add result of createBlock() to document element, with id = **'fatherId'** , create list with all children and add everyone to 'main block' element, which has id = **listId**
 
+```
+detailBlocks.forEach(block => {
+    //створили блок
+    const createdBlock = createBlock(block.detailBlock)
+    //додали блок на сторінку
+    add(block.fatherId, createdBlock);
+    //додали блоку всі його дочірні елементи
+    createList(block.detailBlock.listItem).map(item => add(block.detailBlock.listId, item))
+})
+```
 
 
 
