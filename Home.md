@@ -7,14 +7,14 @@ Project works with framework **"base.css"** `<link rel="stylesheet" href="https:
 File _data.js_ has all data about block witch will be rendered on page.
 Main array is **detailBlocks **. Every object in _detailBlocks _ has some data about future block: 
 
-` {
+` 
+{
         fatherId: 'timelineRecent',
         detailBlock: {
             blockId: 1,
             tag: 'li',
             tagClasses: [],
             title: 'RECENT',
-
             listId: 'recentItems',
             listItem: {
                 tag: 'li',
@@ -24,6 +24,7 @@ Main array is **detailBlocks **. Every object in _detailBlocks _ has some data a
             },
             htmlCreator: htmlRecentBlock,
         },
-    }`
+    }
+`
 
 
