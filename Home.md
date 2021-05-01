@@ -14,6 +14,7 @@ Main array is **detailBlocks **. Every object in _detailBlocks _ has some data a
             tag: 'li',
             tagClasses: [],
             title: 'RECENT',
+
             listId: 'recentItems',
             listItem: {
                 tag: 'li',
