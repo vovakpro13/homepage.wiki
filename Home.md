@@ -34,7 +34,7 @@ The properties like 'fatherId', 'detailBlock', 'detailBlock.tag',
 
 
 ```
-If you need set some attributes for you block or block child, use **'attributes'** property in _detailBlock_ :
+If you need set some attributes for you block or block child, use **'attributes'** property in _detailBlock_ or _listItem_ :
 
 ```
 ...
