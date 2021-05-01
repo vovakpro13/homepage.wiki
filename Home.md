@@ -4,10 +4,10 @@ Project works with framework **"base.css"** `<link rel="stylesheet" href="https:
 
 ### About JS Framework, written by me)
 
-File _data.js_ has all data about block witch will be rendered on page.
-Main array is **detailBlocks **. Every object in _detailBlocks _ has some data about future block: 
+File _data.js_ has all data about blocks witch will be rendered on page.
+Main array is **detailBlocks ** . Every object in _detailBlocks_ has some information about future block: 
 
-` 
+``` 
 {
         fatherId: 'timelineRecent',
         detailBlock: {
@@ -25,6 +25,6 @@ Main array is **detailBlocks **. Every object in _detailBlocks _ has some data a
             htmlCreator: htmlRecentBlock,
         },
     }
-`
+```
 
 
