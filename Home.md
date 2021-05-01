@@ -28,5 +28,25 @@ Main array is **detailBlocks** . Every object in _detailBlocks_ has some informa
     },
 }
 ```
+If you need set some attributes for you block or block child, use **attributes** property in _detailBlock_ :
+
+```
+...
+  detailBlock: {
+     ...
+      attributes: [
+         {attr:"style", value: "height:170px"},
+         {attr:"id", value: "hi"}
+      ],
+      ...
+  }
+...
+```
+
+File _code.js_ has dasic functions:  **createList()**, **createBlock()**;
+
+
+
+
 
 
