@@ -7,6 +7,8 @@ Project works with framework **"base.css"** `<link rel="stylesheet" href="https:
 File _data.js_ has all data about blocks witch will be rendered on page.
 Main array is **detailBlocks** . Every object in _detailBlocks_ has some information about future block: 
 
+The properties like 'fatherId', 'detailBlock', 'detailBlock.tag', 'detailBlock.listId', 'detailBlock.listItem' and all 'listItem' children are **required** !!
+
 ``` 
 {
    fatherId: 'timelineRecent',
@@ -27,8 +29,11 @@ Main array is **detailBlocks** . Every object in _detailBlocks_ has some informa
        htmlCreator: htmlRecentBlock,
     },
 }
+
+
+
 ```
-If you need set some attributes for you block or block child, use **attributes** property in _detailBlock_ :
+If you need set some attributes for you block or block child, use **'attributes'** property in _detailBlock_ :
 
 ```
 ...
