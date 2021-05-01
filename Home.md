@@ -1,4 +1,4 @@
-### Resume
+## Resume
 
 Project works with framework **"base.css"** `<link rel="stylesheet" href="https://volodymyrkushnir.com/assets/stylesheets/base.css">`
 
@@ -7,7 +7,8 @@ Project works with framework **"base.css"** `<link rel="stylesheet" href="https:
 File _data.js_ has all data about blocks witch will be rendered on page.
 Main array is **detailBlocks** . Every object in _detailBlocks_ has some information about future block: 
 
-The properties like 'fatherId', 'detailBlock', 'detailBlock.tag', 'detailBlock.listId', 'detailBlock.listItem' and all 'listItem' children are **required** !!
+The properties like 'fatherId', 'detailBlock', 'detailBlock.tag', 
+'detailBlock.listId', 'htmlCreator', 'detailBlock.listItem' and all 'listItem' children are **required** !!
 
 ``` 
 {
@@ -48,7 +49,13 @@ If you need set some attributes for you block or block child, use **'attributes'
 ...
 ```
 
-File _code.js_ has dasic functions:  **createList()**, **createBlock()**;
+File _code.js_ has basic functions:  **createList()**, **createBlock()**
+
+### createList()
+
+This function is used for getting array with Node`s objects
+
+**Parameters for createList()** : _tag_ , _classList_ , _attributes_ , _data_ , _htmlCreator _
 
 
 
