@@ -48,7 +48,8 @@ If you need set some attributes for you block or block child, use **'attributes'
   }
 ...
 ```
-
+# Render _detailBlocks_
+Ok, we have array with a lot of objects. And now we must cnvert simple object data to something HTML
 File _code.js_ has basic functions:  **createList()**, **createBlock()**
 
 ### createList()
